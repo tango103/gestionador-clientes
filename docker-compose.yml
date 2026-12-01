@@ -77,7 +77,7 @@ services:
   # HTTPS for a public domain (docs/deployment.md). Not started unless asked for:
   # docker compose --profile https up -d
   caddy:
-    image: caddy:2.10-alpine
+    image: caddy:2.11-alpine
     profiles: ["https"]
     restart: unless-stopped
     environment:
